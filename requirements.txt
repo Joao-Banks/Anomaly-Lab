@@ -1,0 +1,8 @@
+# Tested core with pandas 2.2.3, numpy 2.3.5, scikit-learn 1.8.0, pytest 9.0.2.
+# On Windows use the project's Python 3.14 virtual environment.
+streamlit>=1.60,<2
+pandas>=2.2,<4
+numpy>=2.0,<3
+scikit-learn>=1.6,<2
+plotly>=5.20,<7
+pytest>=8,<10

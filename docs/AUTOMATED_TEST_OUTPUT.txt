@@ -1,0 +1,6 @@
+December 12, 2026 | Python execution environment
+
+...............................                                          [100%]
+31 passed in 3.44s
+
+NOTE: 28 core/Plotly checks and 3 simulated UI-flow checks; not a Windows browser acceptance test.
